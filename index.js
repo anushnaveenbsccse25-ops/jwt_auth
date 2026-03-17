@@ -2,7 +2,7 @@ import express from 'express'
 import jwt from 'jsonwebtoken'
 
 const app=express()
-const port= 7777;
+const port= 6667;
 
 app.use(express.json())
 
